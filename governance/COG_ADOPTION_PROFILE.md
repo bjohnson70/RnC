@@ -88,7 +88,10 @@ review is recorded. Transitions: Active to Under Review when a cited source
 changes or is superseded; Under Review to Active when the reviewer confirms
 or revises the document; Under Review to Superseded or Retired when the
 review finds it no longer applies. This extension is documented here as
-COG-STD-004 section 6 permits.
+COG-STD-004 section 6 permits. The repository owner confirmed the Under
+Review lifecycle state and the `archive/` folder. `archive/` keeps
+superseded and retired material so historical information is preserved.
+Archived material is not deleted as part of this rule.
 
 ## Local Deviations
 

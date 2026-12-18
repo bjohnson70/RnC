@@ -27,8 +27,14 @@ stored in RnC. Rules for adding and maintaining sources are in
 
 ## Candidate Sources (Not Yet Stored)
 
-Candidates are suggestions for the repository owner to confirm. Nothing here
-is a source of record until it is stored and given a Source ID.
+California law is in scope, so the California candidates below are in scope.
+They remain candidates and are not yet stored. Nothing here is a source of
+record until it is stored and given a Source ID.
+
+General guidance follows the 2027 Privacy Rule final rule, 91 FR 74848,
+published Nov 19, 2026, effective Jan 19, 2027, with compliance required by
+Jul 19, 2027. Guidance notes when a provision it relies on is not yet in
+effect, or not yet required for compliance.
 
 | Candidate | Jurisdiction | Why it may apply |
 | --- | --- | --- |

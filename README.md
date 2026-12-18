@@ -78,6 +78,9 @@ them.
   standards RnC adopts, pinned to a COG commit.
 - [ADR-0001](governance/ADR-0001-separate-sources-of-record-from-general-guidance.md):
   the decision to separate official sources from general guidance.
+- [ADR-0002](governance/ADR-0002-repository-owner-decisions.md):
+  repository owner decisions on approval, California scope, the 2027
+  Privacy Rule baseline, and retention.
 
 ## Relationship to COG
 

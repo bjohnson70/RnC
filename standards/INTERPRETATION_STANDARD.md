@@ -37,6 +37,9 @@ Every interpretation or best practice MUST contain:
   [SOURCE_AND_CITATION_STANDARD.md](SOURCE_AND_CITATION_STANDARD.md) section 9,
   with the SHA-256 of each source edition relied on, so a later change to
   that source can be detected by comparison
+- For each provision relied on, whether it is in effect and whether
+  compliance is required yet, giving the effective date and compliance date
+  where they are in the future
 - The general position or rule, stated plainly
 - Rationale
 - Applicability: which covered entities, business associates, roles, or activities it applies to
@@ -56,9 +59,19 @@ Use [INTERPRETATION_TEMPLATE.md](../templates/INTERPRETATION_TEMPLATE.md) or
   Project Lifecycle Extension).
 - Replaced guidance becomes **Superseded** and links its replacement.
   Guidance that no longer applies becomes **Retired**. Superseded and
-  retired guidance MAY be moved to `archive/`.
+  retired guidance is retained in `archive/` so historical information is
+  preserved. Archived material is not deleted as part of this rule.
 
-The approving authority is to be confirmed by the repository owner.
+The approving authority is the repository owner.
+
+## 4.1 Privacy Rule Baseline
+
+General guidance is written against the 2027 Privacy Rule requirements in
+final rule 91 FR 74848, published Nov 19, 2026, effective Jan 19, 2027, with
+compliance required by Jul 19, 2027. For each provision relied on, the
+guidance states whether that provision is in effect and whether compliance
+is required yet, and gives the effective date and compliance date where
+they are in the future.
 
 ## 5. Separation from Official Text
 

@@ -25,9 +25,15 @@ superseded_by: ""
 
 ## Requirements Addressed
 
-| Citation | Requirement | SHA-256 of source edition relied on |
-| --- | --- | --- |
-| `RNC-SRC-####, [provision]` | [short summary] | `[sha256]` |
+| Citation | Requirement | In effect | Compliance required | Effective date | Compliance date | SHA-256 of source edition relied on |
+| --- | --- | --- | --- | --- | --- | --- |
+| `RNC-SRC-####, [provision]` | [short summary] | [Yes / No] | [Yes / No] | [date if not yet in effect] | [date if compliance is not yet required] | `[sha256]` |
+
+General guidance is written against the 2027 Privacy Rule requirements
+(final rule 91 FR 74848, published Nov 19, 2026, effective Jan 19, 2027,
+compliance required by Jul 19, 2027). For each provision relied on, record
+whether it is in effect and whether compliance is required yet. Give the
+effective date and compliance date where they are in the future.
 
 ## Rule or Practice
 
@@ -45,7 +51,7 @@ superseded_by: ""
 
 | Approving authority | Date | Notes |
 | --- | --- | --- |
-| Pending | | |
+| Repository owner | Pending | The repository owner approves. |
 
 ## Change History
 
